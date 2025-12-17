@@ -1,0 +1,19 @@
+{
+  "name": "Multi-Mode Calculator",
+  "short_name": "Calculator",
+  "description": "A versatile calculator with Basic, Scientific, and Unit Converter modes",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f23",
+  "theme_color": "#667eea",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/calculator.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "productivity"]
+}
